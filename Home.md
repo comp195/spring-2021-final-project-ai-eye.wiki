@@ -9,7 +9,7 @@ This wiki page is meant to support accessing and retrieval of documentation pert
 [System Design Report](https://drive.google.com/file/d/1EmKBPM0XyjFp2ENsmRrWaLAdxxDUp0cR/view?usp=sharing)\
 [Meeting Notes](https://drive.google.com/file/d/1IlKfEkXUXOS1D-cuKOUTHR0cD5gjxHM8/view?usp=sharing)
 
-**Informational Links**\
+**Helpful Links**\
 [Car Detection](https://www.analyticsvidhya.com/blog/2020/04/vehicle-detection-opencv-python/)\
 [Creating Data Sets for Image Recognition](https://youtu.be/_4A9inxGqRM)\
 [Google Colab YOLOv4](https://colab.research.google.com/drive/1zmeSTP3J5zu2d5fHgsQC06DyYEYJFXq1?usp=sharing)\
