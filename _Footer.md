@@ -1,1 +1,1 @@
-Team
+Team Members: Iris Huang, Haya Syed, Angela Ayala
