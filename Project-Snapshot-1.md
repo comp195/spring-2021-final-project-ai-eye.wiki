@@ -5,7 +5,7 @@
 - Website Design
 - Began training of ambulance data set
  
-**Pending Tasks**
+**Pending Tasks before next Snapshot**
 - Ambulance Training data set update
 - Labeling of Emergency Vehicles data set
 - Finalize website design
