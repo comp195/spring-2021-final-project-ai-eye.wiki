@@ -19,4 +19,4 @@
 **Helpful Links**\
 [Project Progress](https://github.com/comp195/spring-2021-final-project-ai-eye/projects/1)\
 [README file](https://github.com/comp195/spring-2021-final-project-ai-eye/blob/master/README.md)\
-![Gantt Chart](Gantt Chart-02-21-2021.jpg)
+[Gantt Chart](https://drive.google.com/file/d/1M0BPf7nL7Kw_3Lp0TF5y0sMkhdt3az9z/view?usp=sharing)
