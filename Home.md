@@ -16,7 +16,7 @@ This wiki page is meant to support accessing and retrieval of documentation pert
 [Obtaining Data Sets for Image Recognition](https://www.kaggle.com/datasets)\
 [Pedestrian Detection](https://circuitdigest.com/tutorial/real-life-object-detection-using-opencv-python-detecting-objects-in-live-video)\
 [Sign Detection](https://www.pyimagesearch.com/2019/11/04/traffic-sign-classification-with-keras-and-deep-learning/)\
-[Using YOLOv4 in Google Colab](https://youtu.be/_zrNUzDS8Zc)\
+[Using YOLOv4 in Google Colab](https://youtu.be/_zrNUzDS8Zc)
 
 
 
