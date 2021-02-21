@@ -1,7 +1,6 @@
 ### AI Eye
 ---
 **Welcome to our 2021 Senior Project Wiki page.** \
-Team Members: Iris Huang, Haya Syed, Angela Ayala
 
 **Purpose**\
 This wiki page is meant to support accessing and retrieval of documentation pertinent to this project. 
