@@ -7,7 +7,11 @@ This wiki page is meant to support accessing and retrieval of documentation pert
 
 **Documentation**\
 [System Design Report](https://drive.google.com/file/d/1EmKBPM0XyjFp2ENsmRrWaLAdxxDUp0cR/view?usp=sharing)\
-[Meeting Notes](https://drive.google.com/file/d/1IlKfEkXUXOS1D-cuKOUTHR0cD5gjxHM8/view?usp=sharing)
+[Meeting Notes](https://drive.google.com/file/d/1IlKfEkXUXOS1D-cuKOUTHR0cD5gjxHM8/view?usp=sharing)\
+[Weekly CheckIns](https://github.com/comp195/spring-2021-final-project-ai-eye/wiki/Weekly-Standup-CheckIns-with-Professor)\
+
+**Project Snapshots**\
+[Snapshot #1: 02/21/2021](https://github.com/comp195/spring-2021-final-project-ai-eye/wiki/Project-Snapshot-1)\
 
 **Helpful Links**\
 [Car Detection](https://www.analyticsvidhya.com/blog/2020/04/vehicle-detection-opencv-python/)\
