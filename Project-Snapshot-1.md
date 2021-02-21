@@ -18,6 +18,6 @@
 
 **Helpful Links**\
 Project Progress\
-README file\
+[README file](https://github.com/comp195/spring-2021-final-project-ai-eye/blob/master/README.md)\
 Project Plan\
 Gantt Chart
