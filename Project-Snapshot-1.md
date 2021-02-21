@@ -17,7 +17,7 @@
 - Time limitations with using Google Colab Space
 
 **Helpful Links**\
-Project Progress\
+[Project Progress](https://github.com/comp195/spring-2021-final-project-ai-eye/projects/1)\
 [README file](https://github.com/comp195/spring-2021-final-project-ai-eye/blob/master/README.md)\
 Project Plan\
 Gantt Chart
