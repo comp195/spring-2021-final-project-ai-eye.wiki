@@ -17,6 +17,7 @@ This wiki page is meant to support accessing and retrieval of documentation pert
 [Car Detection](https://www.analyticsvidhya.com/blog/2020/04/vehicle-detection-opencv-python/)\
 [Creating Data Sets for Image Recognition](https://youtu.be/_4A9inxGqRM)\
 [Google Colab YOLOv4](https://colab.research.google.com/drive/1zmeSTP3J5zu2d5fHgsQC06DyYEYJFXq1?usp=sharing)\
+[Label Images for Object Detection](https://youtu.be/1d7u8wTmA80)\
 [Obtaining Data Sets for Image Recognition](https://www.kaggle.com/datasets)\
 [Pedestrian Detection](https://circuitdigest.com/tutorial/real-life-object-detection-using-opencv-python-detecting-objects-in-live-video)\
 [Sign Detection](https://www.pyimagesearch.com/2019/11/04/traffic-sign-classification-with-keras-and-deep-learning/)\
