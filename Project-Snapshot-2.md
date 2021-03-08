@@ -6,6 +6,7 @@
  
 **Pending Tasks before next Snapshot**
 - Training of emergency vehicles data set
+- Test the model
 - Begin website build
 - Gather night vision data set
 - Label night vision data set (if needed)
