@@ -12,6 +12,7 @@ This wiki page is meant to support accessing and retrieval of documentation pert
 
 **Project Snapshots**\
 [Snapshot #1: 02/21/2021](https://github.com/comp195/spring-2021-final-project-ai-eye/wiki/Project-Snapshot-1)\
+[Snapshot #2: 03/07/2021](https://github.com/comp195/spring-2021-final-project-ai-eye/wiki/Project-Snapshot-2)\
 [Snapshot #3: 03/21/2021](https://github.com/comp195/spring-2021-final-project-ai-eye/wiki/Project-Snapshot-3)
 
 **Helpful Links**\
