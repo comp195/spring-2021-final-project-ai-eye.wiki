@@ -4,9 +4,9 @@ Completed Activities
 * Training of signs data set
 * Labeling of emergency vehicles data set
 * Finalized website design
+* Began Website Model
 
 Pending Tasks before next Snapshot
-* Began Website Model
 * Training of emergency vehicles data set
 * Test the model
 * Gather night vision data set
