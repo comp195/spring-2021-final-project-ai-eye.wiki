@@ -7,16 +7,16 @@ Completed Activities
 * Began Website Model
 
 Pending Tasks before next Snapshot
-* Training of emergency vehicles data set
+* Debugging Colab for better efficiency of datasets
+* Re-training of all data sets
 * Test the model
-* Gather night vision data set
 * Label night vision data set (if needed)
 * Begin image denoising effort
-* Debugging Colab for better efficiency of datasets
+* Research adding noise to existing data sets
+
 
 Challenges or Concerns
 
-* Obtain object detection at night data set
 * Image denoising with OpenCV
 * Time limitations with using Google Colab Space
 * Debugging Colab for better accuracy
