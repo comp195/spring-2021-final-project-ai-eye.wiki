@@ -12,12 +12,14 @@ Pending Tasks before next Snapshot
 * Gather night vision data set
 * Label night vision data set (if needed)
 * Begin image denoising effort
+* Debugging Colab for better efficiency of datasets
 
 Challenges or Concerns
 
 * Obtain object detection at night data set
 * Image denoising with OpenCV
 * Time limitations with using Google Colab Space
+* Debugging Colab for better accuracy
 
 Helpful Links
 * [Project Progress -  Canban Chart](https://github.com/comp195/spring-2021-final-project-ai-eye/projects/1)
