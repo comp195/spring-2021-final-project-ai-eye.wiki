@@ -6,6 +6,6 @@
 | 03/04/21 | Discussed current work effort: Haya completed training data set and began website build. Angela data set training still in the works. For next Snapshot, create new wikipage and update link information to include updated work schedule (GANTT chart) and commits.|
 | 03/11/21 | Spring Break
 | 03/18/21 | Discussed Website Model and training datasets as well as plan for image denoising.
-| 03/25/21 |  |
+| 03/25/21 | Discussed current data set retraining and completion of initial training of data set. Prof. asked that we look into cost of license to use Google Colab unrestricted, and dropping night vision dataset. |
 | 04/01/21 |  |
 | 04/08/21 |  |
