@@ -14,6 +14,9 @@ Challenges or Concerns
 * Debugging Colab for better accuracy
 * Increasing data set size for training
 
+Examples
+![](https://github.com/comp195/spring-2021-final-project-ai-eye/blob/master/Dataset/example/City.JPG)
+![](https://github.com/comp195/spring-2021-final-project-ai-eye/blob/master/Dataset/example/highway.JPG)
 
 Helpful Links
 * [Project Progress -  Canban Chart](https://github.com/comp195/spring-2021-final-project-ai-eye/projects/1)
